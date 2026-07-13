@@ -72,7 +72,7 @@ def classify_message_type(
         dict[str, Any]: Message type analysis result.
     """
 
-    clean_text = validate_text(text)
+    clean_text = _validate_text(text)
     labels = candidate_labels or MESSAGE_TYPES
 
     output = get_zero_shot_classifier()(
