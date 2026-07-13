@@ -61,7 +61,7 @@ def translate(text: str, target_language: str) -> str:
         str: The translated text.
     """
 
-  
+ 
     if target_language not in TARGET_LANGUAGES:
         raise ValueError(
             f"Target language '{target_language}' is not supported."
