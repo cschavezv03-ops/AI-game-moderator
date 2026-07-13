@@ -3,3 +3,6 @@ transformers>=4.44
 sentencepiece>=0.2
 protobuf>=4.25
 lingua-language-detector>=2.0
+gradio>=6.0
+pandas>=2.0
+accelerate>=0.30
